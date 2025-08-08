@@ -1,0 +1,4 @@
+gymnasium
+rclpy
+opencv-python
+numpy
